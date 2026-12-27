@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kunstbruder E-Commerce — Case Study | Abdul Malik</title>
+    <meta name="description" content="Freelance Magento 2 development for Kunstbruder (kunstbruder.de), a German art-print store: configurable canvas products, layered navigation, product feeds and storefront customisation.">
+    <meta property="og:type" content="article">
+    <meta property="og:title" content="Kunstbruder E-Commerce — Case Study | Abdul Malik">
+    <meta property="og:description" content="Configurable canvas/poster products, layered navigation, search, gift cards and product feeds for a German art-print store on Magento 2.">
+    <meta property="og:image" content="../assets/images/kunstbruder/homepage.jpg">
+    <link rel="stylesheet" href="../css/styles.css">
+    <link rel="stylesheet" href="../css/case-study.css">
+</head>
+<body>
+    <nav id="navbar">
+        <div class="nav-container">
+            <a href="../index.html" class="logo">AM</a>
+            <div class="menu-toggle" onclick="toggleMenu()">
+                <span></span><span></span><span></span>
+            </div>
+            <ul class="nav-links" id="navLinks">
+                <li><a href="../index.html#home">Home</a></li>
+                <li><a href="../index.html#about">About</a></li>
+                <li><a href="../index.html#experience">Experience</a></li>
+                <li><a href="../index.html#skills">Skills</a></li>
+                <li><a href="../index.html#projects" class="active">Portfolio</a></li>
+                <li><a href="../index.html#testimonials">Testimonials</a></li>
+                <li><a href="../index.html#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section class="case-hero">
+        <div class="case-hero-inner">
+            <p class="case-breadcrumb"><a href="../index.html#projects">&larr; Back to Portfolio</a></p>
+            <h1>Kunstbruder <span class="highlight">E-Commerce</span></h1>
+            <p class="case-subtitle">Freelance Magento 2 development for kunstbruder.de — a German art-print store: configurable canvas products, discovery, feeds and storefront customisation.</p>
+            <div class="case-meta">
+                <span><strong>Role:</strong> Magento Developer (Freelance)</span>
+                <span><strong>Type:</strong> Freelance client project</span>
+                <span><strong>Market:</strong> Germany</span>
+            </div>
+            <div class="case-hero-actions">
+                <a href="https://www.kunstbruder.de/" target="_blank" rel="noopener noreferrer" class="btn btn-primary">Visit Live Site</a>
+                <a href="../index.html#contact" class="btn btn-secondary">Get In Touch</a>
+            </div>
+            <div class="case-stats">
+                <div class="case-stat"><h3>30+</h3><p>Modules on the platform</p></div>
+                <div class="case-stat"><h3>Magento 2</h3><p>Community Edition store</p></div>
+                <div class="case-stat"><h3>Canvas</h3><p>Configurable art products</p></div>
+                <div class="case-stat"><h3>Gift Cards</h3><p>For art lovers</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="overview">
+        <div class="section-header">
+            <h2>Overview</h2>
+            <p>Canvas art and posters for the German market</p>
+        </div>
+        <p class="case-lead">Kunstbruder is a German online art store selling canvas prints, posters, framed pictures, wall calendars and gift cards — Banksy and street art, abstract, pop art, skylines and nature themes. As a freelance Magento developer I worked on the store: configurable format/size pricing per artwork, layered navigation and search, product feeds, gift cards, performance and a customised responsive theme for the German market.</p>
+        <div class="arch-flow" aria-label="Platform architecture">
+            <div class="arch-box"><h4>Storefront</h4><p>Customised theme, blog</p></div>
+            <div class="arch-arrow" aria-hidden="true">&rarr;</div>
+            <div class="arch-box"><h4>Magento 2</h4><p>Catalogue, search, filters</p></div>
+            <div class="arch-arrow" aria-hidden="true">&rarr;</div>
+            <div class="arch-box"><h4>Customisations</h4><p>Swatches, content, gift cards</p></div>
+            <div class="arch-arrow" aria-hidden="true">&rarr;</div>
+            <div class="arch-box"><h4>Channels</h4><p>Product feeds, marketplaces, reports</p></div>
+        </div>
+    </section>
+
+    <section id="screenshots" class="case-section-alt">
+        <div class="case-section-inner">
+            <div class="section-header">
+                <h2>The Live Storefront</h2>
+                <p>Public pages from kunstbruder.de today</p>
+            </div>
+            <div class="case-gallery">
+                <figure><img src="../assets/images/kunstbruder/homepage.jpg" alt="Kunstbruder homepage" loading="lazy">
+                    <figcaption><strong>Homepage.</strong> Canvas art prints with seasonal campaign and free shipping.</figcaption></figure>
+                <figure><img src="../assets/images/kunstbruder/category.jpg" alt="Kunstbruder category page" loading="lazy">
+                    <figcaption><strong>Category page.</strong> Canvas prints listing with sorting and from-prices in EUR.</figcaption></figure>
+                <figure><img src="../assets/images/kunstbruder/product.jpg" alt="Kunstbruder product page" loading="lazy">
+                    <figcaption><strong>Product page.</strong> Format, frame and size pricing per artwork.</figcaption></figure>
+                <figure><img src="../assets/images/kunstbruder/search.jpg" alt="Kunstbruder search results" loading="lazy">
+                    <figcaption><strong>Search.</strong> Results for Banksy artworks.</figcaption></figure>
+                <figure><img src="../assets/images/kunstbruder/cart.jpg" alt="Kunstbruder guest cart" loading="lazy">
+                    <figcaption><strong>Guest cart.</strong> Captured with no personal data entered and no order placed.</figcaption></figure>
+            </div>
+        </div>
+    </section>
+
+    <section id="case-studies">
+        <div class="case-section-inner">
+            <div class="section-header">
+                <h2>What I Did</h2>
+                <p>High-level highlights — internal implementation details stay with the client</p>
+            </div>
+            <div class="case-cards">
+                <article class="case-card"><span class="case-card-number">Case Study 1</span>
+                    <h3>Configurable Art Products</h3><ul>
+                        <li>Canvas, poster and framed-poster formats with size-based pricing</li>
+                        <li>Custom swatches for material and frame choices</li>
+                        <li>Large-format options up to 100x150 cm with clear price steps</li>
+                        <li>Gift cards, sale pricing and free-shipping messaging</li></ul>
+                    <p class="case-lesson"><strong>Lesson learned:</strong> art buyers compare sizes visually — clear format and price steps prevent abandonment.</p></article>
+                <article class="case-card"><span class="case-card-number">Case Study 2</span>
+                    <h3>Discovery: Search, Filters &amp; Categories</h3><ul>
+                        <li>Ajax layered navigation for large art catalogues</li>
+                        <li>Search across artists, styles and themes</li>
+                        <li>Canvas, wall pictures, calendars, bestsellers and new arrivals</li>
+                        <li>Product feeds for external channels and advanced reporting</li></ul>
+                    <p class="case-lesson"><strong>Lesson learned:</strong> feeds and filters turn a big catalogue into discoverable inventory.</p></article>
+                <article class="case-card"><span class="case-card-number">Case Study 3</span>
+                    <h3>Storefront, Content &amp; Performance</h3><ul>
+                        <li>Customised responsive theme for a German-language storefront</li>
+                        <li>Campaign banners, seasonal promotions, cookie consent</li>
+                        <li>Lazy loading of artwork imagery</li>
+                        <li>Blog, newsletter and social channels</li></ul>
+                    <p class="case-lesson"><strong>Lesson learned:</strong> image-heavy stores live or die by lazy loading and campaign flexibility.</p></article>
+                <article class="case-card"><span class="case-card-number">Case Study 4</span>
+                    <h3>Operations &amp; Deployment</h3><ul>
+                        <li>Order management and catalogue maintenance tooling</li>
+                        <li>EUR VAT-inclusive pricing for German customers</li>
+                        <li>24-hour dispatch messaging and shipping configuration</li>
+                        <li>Deployment scripts for repeatable releases</li></ul>
+                    <p class="case-lesson"><strong>Lesson learned:</strong> scripted deployments make freelance maintenance safe and repeatable.</p></article>
+            </div>
+        </div>
+    </section>
+
+    <section id="timeline" class="case-section-alt">
+        <div class="case-section-inner">
+            <div class="section-header">
+                <h2>Timeline</h2>
+                <p>Freelance client engagement</p>
+            </div>
+            <div class="case-timeline">
+                <div class="case-timeline-item"><div class="case-timeline-year">Build</div>
+                    <p><strong>Store build.</strong> Magento 2 store, customised theme, configurable art catalogue.</p></div>
+                <div class="case-timeline-item"><div class="case-timeline-year">Channels</div>
+                    <p><strong>Discovery &amp; channels.</strong> Layered navigation, search, product feeds and reporting.</p></div>
+                <div class="case-timeline-item"><div class="case-timeline-year">Growth</div>
+                    <p><strong>Growth.</strong> Gift cards, campaigns, lazy-load performance, deployment automation.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="results">
+        <div class="case-section-inner">
+            <div class="section-header">
+                <h2>Results &amp; Tech Stack</h2>
+                <p>What this platform proved</p>
+            </div>
+            <div class="case-results">
+                <div class="case-stat"><h3>Canvas</h3><p>Configurable art products</p></div>
+                <div class="case-stat"><h3>Feeds</h3><p>External channel listings</p></div>
+                <div class="case-stat"><h3>German</h3><p>Localised storefront, EUR</p></div>
+            </div>
+            <div class="case-skills">
+                <div class="skill-category">
+                    <h3>Backend</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Magento 2</span>
+                        <span class="skill-tag">PHP</span>
+                        <span class="skill-tag">Custom modules &amp; overrides</span>
+                        <span class="skill-tag">Cron &amp; observers</span>
+                        <span class="skill-tag">Import/export</span>
+                        <span class="skill-tag">MySQL</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Frontend</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Theme customisation</span>
+                        <span class="skill-tag">Less</span>
+                        <span class="skill-tag">jQuery</span>
+                        <span class="skill-tag">Checkout UI (Knockout)</span>
+                    </div>
+                </div>
+                <div class="skill-category"><h3>Integrations</h3><div class="skill-tags">
+                        <span class="skill-tag">Gift cards</span><span class="skill-tag">Product feeds</span>
+                        <span class="skill-tag">Layered navigation</span><span class="skill-tag">Search</span>
+                        <span class="skill-tag">Blog</span><span class="skill-tag">Lazy loading</span>
+                        <span class="skill-tag">Reporting</span></div></div>
+                <div class="skill-category"><h3>Delivery</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag">Freelance delivery</span>
+                        <span class="skill-tag">Theme customisation</span>
+                        <span class="skill-tag">German localisation</span>
+                        <span class="skill-tag">Client support</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="case-section-alt case-cta">
+        <div class="case-section-inner">
+            <div class="section-header">
+                <h2>Want This Kind of Platform Built?</h2>
+                <p>I'm a Senior Full Stack Developer &amp; Technical Lead based in Riyadh, fluent in English and Arabic, registered with the Saudi Council of Engineers, and a Google Cloud Professional Cloud Architect.</p>
+            </div>
+            <div class="case-hero-actions">
+                <a href="../index.html#contact" class="btn btn-primary">Get In Touch</a>
+                <a href="https://www.linkedin.com/in/abdulmalik422" target="_blank" rel="noopener noreferrer" class="btn btn-secondary">LinkedIn</a>
+                <a href="../index.html#projects" class="btn btn-secondary">More Projects</a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Abdul Malik. All rights reserved.</p>
+        <p>Built with passion for web development</p>
+    </footer>
+
+    <script>
+        function toggleMenu() {
+            document.getElementById('navLinks').classList.toggle('active');
+        }
+        window.addEventListener('scroll', function () {
+            document.getElementById('navbar').classList.toggle('scrolled', window.scrollY > 50);
+        });
+        document.querySelectorAll('.nav-links a').forEach(function (link) {
+            link.addEventListener('click', function () {
+                document.getElementById('navLinks').classList.remove('active');
+            });
+        });
+    </script>
+</body>
+</html>
