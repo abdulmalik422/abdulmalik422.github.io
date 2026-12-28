@@ -231,10 +231,10 @@ const showcaseCertificates = {
     },
     gcloud: {
         issuer: 'Google Cloud',
-        title: 'Google Cloud Infrastructure',
+        title: 'Professional Certified Architect',
         recipient: 'Abdul Malik',
         subtitle: 'Cloud Architecture & DevOps',
-        description: 'Covers cloud-native deployment, containerization, networking, and scalable infrastructure management on Google Cloud Platform.'
+        description: 'Validates expertise in designing, developing, and managing robust, secure, scalable, highly available, and dynamic solutions on Google Cloud Platform.'
     }
 };
 
