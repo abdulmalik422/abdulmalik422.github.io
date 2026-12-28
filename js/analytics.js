@@ -1,16 +1,17 @@
 (function () {
-    const GTM_ID = 'GTM-KZ987QPK';
+    const GA_MEASUREMENT_ID = 'G-RJW46PX67M';
 
     window.dataLayer = window.dataLayer || [];
     window.gtag = window.gtag || function () {
         window.dataLayer.push(arguments);
     };
     window.gtag('js', new Date());
+    window.gtag('config', GA_MEASUREMENT_ID);
 
-    const gtmScript = document.createElement('script');
-    gtmScript.async = true;
-    gtmScript.src = 'https://www.googletagmanager.com/gtm.js?id=' + encodeURIComponent(GTM_ID);
-    document.head.appendChild(gtmScript);
+    const gaScript = document.createElement('script');
+    gaScript.async = true;
+    gaScript.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(GA_MEASUREMENT_ID);
+    document.head.appendChild(gaScript);
 })();
 
 /**
