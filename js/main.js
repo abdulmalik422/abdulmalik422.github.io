@@ -99,6 +99,8 @@ function handleSubmit(event) {
     const email = form.email.value;
     const subject = form.subject.value;
     const message = form.message.value;
+
+    trackPortfolioEvent('contact_form_submit', { subject: subject });
     
     // Create mailto link
     const mailtoLink = `mailto:abdulmalik422@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(`Name: ${name}\nEmail: ${email}\n\nMessage:\n${message}`)}`;
@@ -143,6 +145,7 @@ function switchShowcaseTab(tabName, buttonEl) {
     if (targetPanel) {
         targetPanel.classList.add('active');
     }
+    trackPortfolioEvent('showcase_tab_switch', { tab_name: tabName });
 }
 
 function navigateToShowcaseTab(tabName) {
@@ -231,16 +234,17 @@ const showcaseCertificates = {
     },
     gcloud: {
         issuer: 'Google Cloud',
-        title: 'Google Cloud Infrastructure',
+        title: 'Professional Certified Architect',
         recipient: 'Abdul Malik',
         subtitle: 'Cloud Architecture & DevOps',
-        description: 'Covers cloud-native deployment, containerization, networking, and scalable infrastructure management on Google Cloud Platform.'
+        description: 'Validates expertise in designing, developing, and managing robust, secure, scalable, highly available, and dynamic solutions on Google Cloud Platform.'
     }
 };
 
 function openProjectModal(projectId) {
     const project = showcaseProjects[projectId];
     if (!project) return;
+    trackPortfolioEvent('project_modal_open', { project_id: projectId, project_title: project.title });
 
     const isExternal = project.link.startsWith('http');
     const body = document.getElementById('showcaseModalBody');
@@ -263,6 +267,7 @@ function openProjectModal(projectId) {
 function openCertificateModal(certId) {
     const cert = showcaseCertificates[certId];
     if (!cert) return;
+    trackPortfolioEvent('certificate_modal_open', { certificate_id: certId, certificate_title: cert.title });
 
     const body = document.getElementById('showcaseModalBody');
     body.innerHTML = `
