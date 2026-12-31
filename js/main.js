@@ -238,6 +238,27 @@ const showcaseCertificates = {
         recipient: 'Abdul Malik',
         subtitle: 'Cloud Architecture & DevOps',
         description: 'Validates expertise in designing, developing, and managing robust, secure, scalable, highly available, and dynamic solutions on Google Cloud Platform.'
+    },
+    sce: {
+        issuer: 'Saudi Council of Engineers',
+        title: 'Software Engineer Registration',
+        recipient: 'Abdul Malik',
+        subtitle: 'Accredited Engineering Credential',
+        description: 'Official professional software engineering registration with the Saudi Council of Engineers.'
+    },
+    gcpskills: {
+        issuer: 'Google Cloud',
+        title: 'GCP Compute & Resource Skill Badges',
+        recipient: 'Abdul Malik',
+        subtitle: 'Monitor & Manage Google Cloud Resources • Compute Fundamentals',
+        description: 'Hands-on Google Cloud skill badges validating Compute Engine provisioning, Cloud Monitoring, logging, and IAM operations.'
+    },
+    magento: {
+        issuer: 'E-Commerce Architecture',
+        title: 'Magento Foundation & Agile Certified',
+        recipient: 'Abdul Malik',
+        subtitle: 'Magento 2 Architecture & Agile Delivery',
+        description: 'Validates core Magento 2 platform architecture, modular extension design, and Agile sprint delivery practices.'
     }
 };
 
